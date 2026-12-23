@@ -1,35 +1,73 @@
+<div align="center">
+
+<img src="assets/icon.png" width="128" height="128" alt="Murmur's icon: a ball of fine white dots on black">
+
 # Murmur
 
-Talk to your Mac, and an agent does it. Tap the right Command key, say what you want, and your coding agent (Claude Code, Codex, Gemini CLI and more) works on it.
+**The last interface is your voice.**
+
+Tap right <kbd>⌘</kbd>, point at anything on your Mac and say what you want.<br>
+The coding agent you already use does the work.
+
+### [Download for Mac](https://github.com/MatoMusha/murmur-releases/releases/latest/download/Murmur.dmg)
+
+<sub>macOS 26 or later, Apple silicon. Signed by its maker and notarized by Apple.</sub>
+
+</div>
+
+---
+
+## Say it, and it's done
+
+| You say | You get |
+| :-- | :-- |
+| “Resize these photos for the web” | 12 photos resized |
+| “Put this in a spreadsheet” | Saved as prices.csv |
+| “Clean up my Downloads” | Everything sorted into folders |
+| “Reply yes, but attach the deck” | A reply that waits for your yes |
+
+## Why it feels different
+
+- **Starts with one key.** Tap right <kbd>⌘</kbd> in any app. No window to open, nothing to type.
+- **Knows what “this” is.** Point at a file, a page or a line, and it knows what you mean.
+- **Works out of sight.** A small glass widget shows what's happening while you carry on.
+- **Waits for your yes.** Sends, deletes and posts wait for you.
+- **Listens on your Mac.** Your speech becomes text on the device.
+
+## Bring your own agent
+
+**Claude Code**, **Codex**, **Gemini CLI**, **Goose**, **OpenCode** and more. Don't have one yet? Murmur's welcome sets one up with you.
 
 ## Install
 
-1. **[Download Murmur.dmg](https://github.com/MatoMusha/murmur-releases/releases/latest/download/Murmur.dmg)**
-2. Open it from your Downloads.
-3. Drag **Murmur** onto the **Applications** folder next to it.
-4. Open **Murmur** from Applications. Its welcome helps you pick and set up your agent and the permissions it needs.
+1. **[Download Murmur.dmg](https://github.com/MatoMusha/murmur-releases/releases/latest/download/Murmur.dmg)** and open it.
+2. Drag **Murmur** onto the **Applications** folder next to it.
+3. Open **Murmur** from Applications. Its welcome helps you set up your agent and the permissions it needs.
 
-Murmur is signed by its maker and notarized by Apple, so it opens without warnings.
+<details>
+<summary><b>Prefer Terminal?</b></summary>
 
-Prefer Terminal? Paste this line and press Return. Running it again updates Murmur:
+<br>
+
+Paste this line and press Return. Running it again updates Murmur.
 
 ```sh
 curl -fsSL https://github.com/MatoMusha/murmur-releases/releases/latest/download/install.sh | bash
 ```
 
-## Requirements
+</details>
 
-- macOS 26 or later, on a Mac with Apple silicon (M1 or later).
-- A coding agent. Murmur's welcome sets one up with you if you don't have one yet.
+<details>
+<summary><b>Uninstall</b></summary>
 
-## Updates
-
-Murmur updates itself. The newest version and its notes are always on the [latest release](https://github.com/MatoMusha/murmur-releases/releases/latest).
-
-## Uninstall
+<br>
 
 ```sh
 curl -fsSL https://github.com/MatoMusha/murmur-releases/releases/latest/download/uninstall.sh | bash
 ```
 
 It asks first, then removes Murmur, its data and the permissions you gave it.
+
+</details>
+
+Murmur updates itself. See what's new in the [latest release](https://github.com/MatoMusha/murmur-releases/releases/latest).
