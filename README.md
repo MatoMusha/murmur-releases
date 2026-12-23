@@ -4,9 +4,9 @@
 
 # Murmur
 
-**The last interface is your voice.**
+**The interface for your agents.**
 
-Tap right <kbd>⌘</kbd>, point at anything on your Mac and say what you want.<br>
+Tap your shortcut, point at anything on your Mac and say what you want.<br>
 The coding agent you already use does the work.
 
 ### [Download for Mac](https://github.com/MatoMusha/murmur-releases/releases/latest/download/Murmur.dmg)
@@ -28,7 +28,7 @@ The coding agent you already use does the work.
 
 ## Why it feels different
 
-- **Starts with one key.** Tap right <kbd>⌘</kbd> in any app. No window to open, nothing to type.
+- **Starts with your shortcut.** Choose the key you like and tap it in any app. No window to open, nothing to type.
 - **Knows what “this” is.** Point at a file, a page or a line, and it knows what you mean.
 - **Works out of sight.** A small glass widget shows what's happening while you carry on.
 - **Waits for your yes.** Sends, deletes and posts wait for you.
