@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="assets/icon.png" width="128" height="128" alt="Murmur's icon: a ball of fine white dots on black">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
+  <img src="assets/logo-light.png" width="128" height="128" alt="Murmur's logo: a flat ball of dots">
+</picture>
 
 # Murmur
 
