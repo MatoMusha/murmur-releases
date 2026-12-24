@@ -36,7 +36,7 @@ The coding agent you already use does the work.
 
 ## Bring your own agent
 
-**Claude Code**, **Codex**, **Gemini CLI**, **Goose**, **OpenCode** and more. Don't have one yet? Murmur's welcome sets one up with you.
+**Claude Code** today. Codex and more join once they pass Murmur's safety tests. Don't have one yet? Murmur's welcome sets one up with you.
 
 ## Install
 
