@@ -39,7 +39,7 @@ The coding agent you already use does the work.
 
 ## Bring your own agent
 
-**Claude Code** today. Codex and more join once they pass Murmour's safety tests. Don't have one yet? Murmour's welcome sets one up with you.
+**Claude Code** or **Codex**. More join once they pass Murmour's safety tests. Don't have one yet? Murmour's welcome sets one up with you.
 
 ## Install
 
